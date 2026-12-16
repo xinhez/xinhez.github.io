@@ -511,6 +511,7 @@ a { color: var(--accent); }
 .badge[data-kind="award"]          { --badge-c: #b07d00; }
 .badge[data-kind="press"]          { --badge-c: var(--cat-cv); }
 .badge[data-kind="paper"]          { --badge-c: var(--faint); }
+.badge[data-kind="milestone"]      { --badge-c: var(--accent); }
 
 /* --------------------------------------------------------------- news timeline */
 
