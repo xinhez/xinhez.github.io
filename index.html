@@ -58,7 +58,7 @@
       .hero-photo-btn { width: 100%; max-width: 230px; padding: 0; border: 0; background: none; }
       .hero-photo { width: 100%; aspect-ratio: 1; border-radius: 50%; object-fit: cover; }
       .card-figure { width: 100%; padding: 0; border: 0; background: none; }
-      .card-figure img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+      .card-figure img { width: 100%; aspect-ratio: 3 / 2; object-fit: contain; background: #fff; padding: 8px; }
       [hidden] { display: none !important; }
     </style>
 
@@ -260,6 +260,22 @@
         <div class="cards">
 
           <article class="card">
+            <button class="card-figure" type="button" data-lightbox aria-label="View figure: PaCE">
+              <img src="images/pace_teaser.jpg" alt="PaCE pipeline and per-encoder factor accessibility results" loading="lazy">
+            </button>
+            <div>
+              <a class="card-title" href="https://xinhez.github.io/pace/">A Concept-Based Interpretability Benchmark for Pathology Foundation Models</a>
+              <p class="card-venue">ICLR · 2027</p>
+              <p class="card-body">
+                A <span class="mark">concept-based interpretability benchmark</span> that compares 21
+                frozen pathology foundation models on a shared space of 23 morphology factors drawn
+                from pathology reporting guidelines. How accessible a factor is in a representation
+                turns out to be only weakly related to how much downstream predictions rely on it.
+              </p>
+            </div>
+          </article>
+
+          <article class="card">
             <button class="card-figure" type="button" data-lightbox aria-label="View figure: LiFT">
               <img src="images/lift_teaser.jpg" alt="LiFT: lifted inter-slice feature trajectories" loading="lazy">
             </button>
@@ -324,21 +340,6 @@
             </div>
           </article>
 
-          <article class="card">
-            <button class="card-figure" type="button" data-lightbox aria-label="View figure: CARLA simulated data">
-              <img src="images/carla_teaser.jpg" alt="CARLA simulated data for rare road object detection" loading="lazy">
-            </button>
-            <div>
-              <a class="card-title" href="https://ieeexplore.ieee.org/document/9564932/">CARLA Simulated Data for Rare Road Object Detection</a>
-              <p class="card-venue">IEEE ITSC · 2021</p>
-              <p class="card-body">
-                Uses the CARLA simulator to <span class="mark">generate training data</span> for rare road
-                object detection, improving <span class="mark">sim-to-real transfer</span> for autonomous
-                driving perception.
-              </p>
-            </div>
-          </article>
-
         </div>
       </section>
 
@@ -361,6 +362,31 @@
         </div>
 
         <ul class="pub-list" id="pub-list">
+
+          <li class="pub-item" data-cats="computer-vision comp-bio interpretability" data-featured>
+            <a class="pub-title" href="https://openreview.net/forum?id=dv227oqMy3">A Concept-Based Interpretability Benchmark for Pathology Foundation Models</a>
+            <p class="pub-authors"><strong>X. Zhang</strong>, B. Karlaš, M. Kim, A. Marin-Llobet, P. Jin, Y. Wu, N. Li, Y. Semenov, Q. Li</p>
+            <p class="pub-venue">ICLR · 2027</p>
+            <div class="pub-foot">
+              <span class="pub-badges">
+                <span class="badge" data-cat="computer-vision">Vision</span>
+                <span class="badge" data-cat="comp-bio">Biomedical</span>
+                <span class="badge" data-cat="interpretability">Interpretability</span>
+              </span>
+              <a class="mlink" href="https://xinhez.github.io/pace/">Project page</a>
+              <a class="mlink" href="https://openreview.net/forum?id=dv227oqMy3">OpenReview</a>
+              <a class="mlink" href="https://github.com/xinhez/pace">Code</a>
+              <a class="mlink" href="https://huggingface.co/datasets/xinhez/PaCE">Dataset</a>
+              <button class="tldr-btn" type="button">tl;dr +</button>
+            </div>
+            <p class="pub-tldr" hidden>
+              A model-independent benchmark that compares 21 frozen pathology encoders on a shared
+              space of 23 morphology factors, measuring how linearly accessible each factor is and how
+              much downstream predictions depend on it. Across nine melanoma and colorectal settings
+              the two are only weakly related, and a bottleneck over the 23 factor scores makes each
+              prediction a sum of named factor contributions.
+            </p>
+          </li>
 
           <li class="pub-item" data-cats="interpretability">
             <a class="pub-title" href="https://arxiv.org/abs/2610.40328">Factorized Representations of Concurrent Temporal Variables in Pretrained Language Models</a>
@@ -705,7 +731,7 @@
             </p>
           </li>
 
-          <li class="pub-item" data-cats="computer-vision generative" data-featured>
+          <li class="pub-item" data-cats="computer-vision generative">
             <a class="pub-title" href="https://ieeexplore.ieee.org/document/9564932/">CARLA Simulated Data for Rare Road Object Detection</a>
             <p class="pub-authors">T. Bu&dagger;, <strong>X. Zhang&dagger;</strong>, C. Mertz, J. M. Dolan</p>
             <p class="pub-venue">IEEE ITSC · 2021</p>

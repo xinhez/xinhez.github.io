@@ -612,7 +612,7 @@ a { color: var(--accent); }
 
 .card {
   display: grid;
-  grid-template-columns: 210px 1fr;
+  grid-template-columns: 235px 1fr;
   gap: 1.4rem;
   align-items: center;
   padding: 1rem;
@@ -643,8 +643,11 @@ a { color: var(--accent); }
 
 .card-figure img {
   width: 100%;
-  aspect-ratio: 16 / 10;
-  object-fit: cover;
+  aspect-ratio: 3 / 2;
+  /* show the whole figure; white margins fill whatever the frame leaves over */
+  object-fit: contain;
+  background: #fff;
+  padding: 8px;
   transition: transform .4s var(--ease);
 }
 
